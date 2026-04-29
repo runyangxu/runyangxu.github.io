@@ -1,18 +1,299 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Runyang Xu</title>
+
+  <style>
+    :root {
+      --text: #1f2933;
+      --muted: #52616b;
+      --accent: #1f6feb;
+      --border: #d9e2ec;
+      --bg: #ffffff;
+      --soft-bg: #f7f9fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 32px;
+      margin-bottom: 36px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      color: var(--muted);
+      margin: 4px 0;
+    }
+
+    .links {
+      margin-top: 18px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 16px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    p {
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: var(--soft-bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 4px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 34px;
+      }
+
+      .subtitle {
+        font-size: 17px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Runyang Xu</h1>
-  <p>Statistics Student</p>
+  <div class="container">
 
-  <h2>About Me</h2>
-  <p>I am a statistics student interested in data science and machine learning.</p>
+    <header>
+      <h1>Runyang Xu</h1>
 
-  <h2>Links</h2>
-  <ul>
-    <li><a href="https://github.com/runyangxu">GitHub</a></li>
-  </ul>
+      <p class="subtitle">Statistics Student, Florida State University</p>
+      <p class="subtitle">Incoming M.S. Student in Applied Statistics, University of Michigan</p>
+
+      <div class="links">
+        <a href="https://github.com/runyangxu" target="_blank">GitHub</a>
+        <a href="rx23@fsu.edu">Email</a>
+        <!-- Add LinkedIn later if you want:
+        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank">LinkedIn</a>
+        -->
+      </div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+
+      <p>
+        I am a statistics student at Florida State University and an incoming
+        M.S. student in Applied Statistics at the University of Michigan.
+        My academic interests lie at the intersection of statistical modeling,
+        machine learning, and data-driven decision making.
+      </p>
+
+      <p>
+        I am currently involved in research through RAILab, where I work on
+        problems related to modern machine learning and applied statistical
+        methodology. I am especially interested in building reliable,
+        interpretable, and practically useful models for real-world data.
+      </p>
+    </section>
+
+    <section>
+      <h2>Research Interests</h2>
+
+      <span class="tag">Applied Statistics</span>
+      <span class="tag">Machine Learning</span>
+      <span class="tag">Statistical Modeling</span>
+      <span class="tag">Data Science</span>
+      <span class="tag">Optimization</span>
+      <span class="tag">Reliable AI</span>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <div class="item">
+        <h3>University of Michigan</h3>
+        <p class="meta">M.S. in Applied Statistics, Incoming</p>
+        <p>
+          Graduate study focused on statistical modeling, data analysis,
+          and modern applied statistical methods.
+        </p>
+      </div>
+
+      <div class="item">
+        <h3>Florida State University</h3>
+        <p class="meta">B.S. in Statistics</p>
+        <p>
+          Undergraduate training in probability, statistical inference,
+          regression, computing, and applied data analysis.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Experience</h2>
+
+      <div class="item">
+        <h3>RAILab</h3>
+        <p class="meta">Research Assistant / Student Researcher</p>
+        <p>
+          I am currently working on a research project involving machine learning
+          and applied statistical methods. My work includes literature review,
+          experimental design, data analysis, model evaluation, and implementation.
+        </p>
+        <p>
+          A manuscript based on this project is currently in preparation.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Manuscripts</h2>
+
+      <div class="item">
+        <h3>Manuscript in Preparation</h3>
+        <p class="meta">RAILab project</p>
+        <p>
+          Details will be added after the work becomes publicly available.
+        </p>
+
+        <!-- 
+        Optional: only use this line if your advisor / coauthors are comfortable
+        making the target venue public.
+
+        <p>Target venue: NeurIPS.</p>
+        -->
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <h3>RAILab Research Project</h3>
+        <p>
+          Ongoing research project involving statistical learning, model evaluation,
+          and empirical analysis. Code and additional details will be added when
+          the project is ready for public release.
+        </p>
+      </div>
+
+      <div class="item">
+        <h3>Future Projects</h3>
+        <p>
+          I plan to add selected coursework, data analysis, and machine learning
+          projects here as they become polished and publicly shareable.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+
+      <p>
+        <span class="tag">Python</span>
+        <span class="tag">R</span>
+        <span class="tag">Statistics</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Data Analysis</span>
+        <span class="tag">LaTeX</span>
+        <span class="tag">Git</span>
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+
+      <p>
+        I am open to research collaborations, applied statistics projects,
+        and opportunities related to statistical machine learning and data science.
+      </p>
+
+      <p>
+        Email: <a href="rx23@fsu.edu">rx23@fsu.edu</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2026 Runyang Xu. Last updated: April 2026.</p>
+    </footer>
+
+  </div>
 </body>
 </html>
