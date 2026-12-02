@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Runyang Xu - M.S. student in Applied Statistics at the University of Michigan. Statistical modeling, machine learning, quantitative research, and data science." />
 
-  <title>Runyang Xu</title>
+  <title>Runyang Xu | Applied Statistics & Data Science</title>
 
   <style>
     :root {
@@ -22,10 +24,11 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text);
       background: var(--bg);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     .container {
@@ -36,18 +39,19 @@
 
     header {
       border-bottom: 1px solid var(--border);
-      padding-bottom: 32px;
-      margin-bottom: 36px;
+      padding-bottom: 28px;
+      margin-bottom: 28px;
     }
 
     h1 {
       font-size: 42px;
       margin: 0 0 8px;
       font-weight: 700;
+      letter-spacing: -1px;
     }
 
     .subtitle {
-      font-size: 19px;
+      font-size: 18px;
       color: var(--muted);
       margin: 4px 0;
     }
@@ -56,54 +60,84 @@
       margin-top: 18px;
     }
 
-    .links a {
-      display: inline-block;
-      margin-right: 16px;
+    a {
       color: var(--accent);
       text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 20px;
       font-weight: 500;
     }
 
-    .links a:hover {
-      text-decoration: underline;
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-bottom: 32px;
+      font-size: 14px;
+    }
+
+    nav a {
+      color: var(--muted);
     }
 
     section {
       margin-bottom: 36px;
+      scroll-margin-top: 20px;
     }
 
     h2 {
       font-size: 24px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 6px;
-      margin-bottom: 16px;
+      margin: 0 0 18px;
     }
 
     h3 {
       font-size: 18px;
-      margin-bottom: 4px;
+      margin: 0 0 4px;
     }
 
     p {
-      margin-top: 0;
+      margin: 0 0 12px;
     }
 
     ul {
       padding-left: 22px;
+      margin: 10px 0 12px;
     }
 
     li {
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .item {
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
     .meta {
       color: var(--muted);
-      font-size: 15px;
-      margin-bottom: 4px;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .item-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 14px;
     }
 
     .tag {
@@ -113,8 +147,22 @@
       border-radius: 999px;
       padding: 4px 10px;
       margin: 4px 6px 4px 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .status {
       font-size: 14px;
       color: var(--muted);
+    }
+
+    .research-group {
+      margin-top: 24px;
+      padding-top: 4px;
+    }
+
+    .skills p {
+      margin-bottom: 10px;
     }
 
     footer {
@@ -126,12 +174,33 @@
     }
 
     @media (max-width: 600px) {
+      .container {
+        padding: 32px 20px;
+      }
+
       h1 {
         font-size: 34px;
       }
 
       .subtitle {
-        font-size: 17px;
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+
+      .item-heading {
+        display: block;
+      }
+
+      .date {
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      nav {
+        gap: 8px 16px;
       }
     }
   </style>
@@ -140,158 +209,522 @@
 <body>
   <div class="container">
 
+    <!-- Header -->
+
     <header>
       <h1>Runyang Xu</h1>
 
-      <p class="subtitle">Statistics Student, Florida State University</p>
-      <p class="subtitle">Incoming M.S. Student in Applied Statistics, University of Michigan</p>
+      <p class="subtitle">
+        M.S. Student in Applied Statistics, University of Michigan
+      </p>
+
+      <p class="subtitle">
+        Statistical Modeling | Machine Learning | Quantitative Research
+      </p>
+
+      <p class="meta">
+        Ann Arbor, Michigan, United States
+      </p>
 
       <div class="links">
-        <a href="https://github.com/runyangxu" target="_blank">GitHub</a>
-        <a href="rx23@fsu.edu">Email</a>
-        <!-- Add LinkedIn later if you want:
-        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/runyangxu"
+           target="_blank"
+           rel="noopener noreferrer">GitHub</a>
+
+        <a href="mailto:runyangg@umich.edu">Email</a>
+
+        <!-- Uncomment after uploading resume.pdf:
+        <a href="resume.pdf" target="_blank">Resume</a>
+        -->
+
+        <!-- Add LinkedIn URL here:
+        <a href="YOUR_LINKEDIN_URL" target="_blank">LinkedIn</a>
         -->
       </div>
     </header>
 
-    <section>
+    <!-- Navigation -->
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+
+    <section id="about">
       <h2>About</h2>
 
       <p>
-        I am a statistics student at Florida State University and an incoming
-        M.S. student in Applied Statistics at the University of Michigan.
-        My academic interests lie at the intersection of statistical modeling,
-        machine learning, and data-driven decision making.
+        I am an M.S. student in Applied Statistics at the University
+        of Michigan, Ann Arbor. I received my B.S. in Statistics
+        from Florida State University.
       </p>
 
       <p>
-        I am currently involved in research through RAILab, where I work on
-        problems related to modern machine learning and applied statistical
-        methodology. I am especially interested in building reliable,
-        interpretable, and practically useful models for real-world data.
+        My interests lie at the intersection of statistical modeling,
+        machine learning, quantitative research, and data-driven
+        decision making. I am particularly interested in developing
+        reliable predictive models, reproducible experimental
+        frameworks, and statistical methods for real-world problems.
+      </p>
+
+      <p>
+        I am currently a Research Assistant at the Responsible AI Lab,
+        working on large language models, benchmark development,
+        and environmental risk prediction. My research experience
+        includes large-scale dataset construction, experimental design,
+        model implementation, and empirical evaluation.
+      </p>
+
+      <p>
+        I am also exploring applications of statistical learning
+        in quantitative finance, financial risk modeling,
+        and fraud detection.
       </p>
     </section>
 
-    <section>
+    <!-- Research Interests -->
+
+    <section id="interests">
       <h2>Research Interests</h2>
 
       <span class="tag">Applied Statistics</span>
-      <span class="tag">Machine Learning</span>
       <span class="tag">Statistical Modeling</span>
+      <span class="tag">Machine Learning</span>
+      <span class="tag">Quantitative Research</span>
+      <span class="tag">Risk Analytics</span>
+      <span class="tag">Large Language Models</span>
       <span class="tag">Data Science</span>
-      <span class="tag">Optimization</span>
-      <span class="tag">Reliable AI</span>
+      <span class="tag">Reproducible Research</span>
     </section>
 
-    <section>
+    <!-- Education -->
+
+    <section id="education">
       <h2>Education</h2>
 
       <div class="item">
-        <h3>University of Michigan</h3>
-        <p class="meta">M.S. in Applied Statistics, Incoming</p>
+        <div class="item-heading">
+          <h3>University of Michigan</h3>
+          <span class="date">Aug 2026 – Present</span>
+        </div>
+
+        <p class="meta">
+          M.S. in Applied Statistics | Ann Arbor, MI
+        </p>
+
         <p>
-          Graduate study focused on statistical modeling, data analysis,
-          and modern applied statistical methods.
+          Graduate coursework in regression analysis,
+          statistical inference, statistical computing,
+          and data science.
         </p>
       </div>
 
       <div class="item">
-        <h3>Florida State University</h3>
-        <p class="meta">B.S. in Statistics</p>
+        <div class="item-heading">
+          <h3>Florida State University</h3>
+          <span class="date">Jan 2024 – Dec 2025</span>
+        </div>
+
+        <p class="meta">
+          B.S. in Statistics | Tallahassee, FL
+        </p>
+
         <p>
           Undergraduate training in probability, statistical inference,
-          regression, computing, and applied data analysis.
+          regression analysis, and applied statistical computing.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-heading">
+          <h3>Beijing Normal-Hong Kong Baptist University</h3>
+          <span class="date">Sep 2021 – May 2023</span>
+        </div>
+
+        <p class="meta">
+          Undergraduate Studies in Statistics | Zhuhai, China
         </p>
       </div>
     </section>
 
-    <section>
+    <!-- Research Experience -->
+
+    <section id="research">
       <h2>Research Experience</h2>
 
-      <div class="item">
-        <h3>RAILab</h3>
-        <p class="meta">Research Assistant / Student Researcher</p>
-        <p>
-          I am currently working on a research project involving machine learning
-          and applied statistical methods. My work includes literature review,
-          experimental design, data analysis, model evaluation, and implementation.
-        </p>
-        <p>
-          A manuscript based on this project is currently in preparation.
-        </p>
+      <div class="item-heading">
+        <h3>Responsible AI Lab (RAILab)</h3>
+        <span class="date">Aug 2025 – Present</span>
       </div>
-    </section>
 
-    <section>
-      <h2>Manuscripts</h2>
+      <p class="meta">
+        Research Assistant | Tallahassee, FL
+      </p>
 
-      <div class="item">
-        <h3>Manuscript in Preparation</h3>
-        <p class="meta">RAILab project</p>
-        <p>
-          Details will be added after the work becomes publicly available.
+      <!-- LLM Model Extraction -->
+
+      <div class="item research-group">
+
+        <div class="item-heading">
+          <h3>LLM Model Extraction Benchmark</h3>
+          <span class="date">May 2026 – Present</span>
+        </div>
+
+        <p class="meta">
+          Research Project | Third Author
         </p>
 
-        <!-- 
-        Optional: only use this line if your advisor / coauthors are comfortable
-        making the target venue public.
+        <p>
+          A research project investigating model extraction
+          and defense mechanisms for large language models
+          through standardized experimental settings.
+        </p>
 
-        <p>Target venue: NeurIPS.</p>
+        <ul>
+          <li>
+            Developed a unified experimental framework for
+            evaluating model extraction attacks and defenses
+            across multiple stages of the extraction lifecycle.
+          </li>
+
+          <li>
+            Constructed large-scale instruction datasets and
+            implemented standardized data preprocessing,
+            deduplication, and query sampling procedures.
+          </li>
+
+          <li>
+            Built reproducible Slurm/GPU pipelines for
+            model inference, surrogate training, attack execution,
+            and empirical evaluation.
+          </li>
+
+          <li>
+            Investigated the relationships between query budgets,
+            model capabilities, behavioral fidelity, and
+            output quality.
+          </li>
+        </ul>
+
+        <p class="status">
+          <strong>Status:</strong> Manuscript under review.
+        </p>
+
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">vLLM</span>
+          <span class="tag">Slurm</span>
+          <span class="tag">HPC</span>
+          <span class="tag">Model Evaluation</span>
+        </div>
+      </div>
+
+      <!-- WildfireIA -->
+
+      <div class="item research-group">
+
+        <div class="item-heading">
+          <h3>WILDFIREIA Benchmark</h3>
+          <span class="date">Jan 2026 – Present</span>
+        </div>
+
+        <p class="meta">
+          Project Lead &amp; First Author
+        </p>
+
+        <p>
+          A machine learning benchmark for predicting wildfire
+          initial-attack outcomes using environmental,
+          meteorological, satellite, and geospatial data.
+          The project focuses on reliable predictive modeling
+          under realistic data availability constraints.
+        </p>
+
+        <ul>
+          <li>
+            Led the design of a benchmark with
+            <strong>38,128 U.S. wildfire events</strong>,
+            establishing temporal validation,
+            data-leakage controls, and standardized
+            evaluation protocols.
+          </li>
+
+          <li>
+            Integrated multi-source environmental and geospatial
+            datasets and developed data loaders for tabular,
+            temporal, spatial, and spatiotemporal inputs.
+          </li>
+
+          <li>
+            Implemented a <strong>16-model benchmark</strong>
+            and an end-to-end training and evaluation pipeline.
+          </li>
+
+          <li>
+            Conducted ablation studies, leave-one-source-out
+            experiments, robustness analysis, and
+            containment-duration evaluation.
+          </li>
+
+          <li>
+            Led first-author manuscript preparation,
+            literature review, experimental analysis,
+            and manuscript revisions.
+          </li>
+        </ul>
+
+        <p class="status">
+          <strong>Status:</strong> arXiv Preprint
+        </p>
+
+        <!-- Add the actual arXiv URL:
+        <p>
+          <a href="YOUR_ARXIV_URL" target="_blank">Paper (arXiv)</a>
+        </p>
         -->
+
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">XGBoost</span>
+          <span class="tag">Deep Learning</span>
+          <span class="tag">Risk Modeling</span>
+          <span class="tag">Temporal Validation</span>
+          <span class="tag">Geospatial Data</span>
+        </div>
+      </div>
+
+      <!-- Wildfire Predictive Modeling -->
+
+      <div class="item research-group">
+
+        <div class="item-heading">
+          <h3>Wildfire Predictive Modeling</h3>
+          <span class="date">Aug 2025 – Present</span>
+        </div>
+
+        <p class="meta">
+          Independent Research Project
+        </p>
+
+        <p>
+          An environmental risk prediction project investigating
+          the use of large-scale meteorological datasets and
+          deep learning models for grid-based wildfire prediction.
+        </p>
+
+        <ul>
+          <li>
+            Developed an end-to-end data processing workflow
+            using five NASA MERRA-2 datasets, transforming
+            raw NetCDF files into aligned geospatial data.
+          </li>
+
+          <li>
+            Adapted the Prithvi-WxC baseline by modifying
+            data loading, tiling, and model interfaces.
+          </li>
+
+          <li>
+            Developed a UNet-based prediction model and
+            evaluated its performance against multiple baselines.
+          </li>
+        </ul>
+
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">Prithvi-WxC</span>
+          <span class="tag">UNet</span>
+          <span class="tag">NASA MERRA-2</span>
+          <span class="tag">NetCDF</span>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h2>Projects</h2>
+    <!-- Selected Projects -->
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+
+      <!-- Fraud Detection -->
 
       <div class="item">
-        <h3>RAILab Research Project</h3>
-        <p>
-          Ongoing research project involving statistical learning, model evaluation,
-          and empirical analysis. Code and additional details will be added when
-          the project is ready for public release.
+
+        <div class="item-heading">
+          <h3>Credit Card Fraud Detection</h3>
+          <span class="date">Nov 2026 – Present</span>
+        </div>
+
+        <p class="meta">
+          Applied Machine Learning | In Progress
         </p>
+
+        <p>
+          Developing a machine learning framework for credit
+          card fraud detection using large-scale synthetic
+          transaction data from the IBM TabFormer dataset,
+          which contains approximately 24 million transactions.
+        </p>
+
+        <p>
+          The project focuses on imbalanced classification,
+          temporal data splitting, predictive modeling,
+          and evaluation under changing transaction patterns.
+          The planned framework compares logistic regression,
+          XGBoost, and PyTorch-based neural networks using
+          AUROC and AUPRC.
+        </p>
+
+        <p>
+          The project also explores SQL-based data storage
+          and Django-based interfaces for model serving
+          and prediction retrieval.
+        </p>
+
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">XGBoost</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Django</span>
+          <span class="tag">Fraud Detection</span>
+        </div>
       </div>
 
+      <!-- Quantitative Finance -->
+
       <div class="item">
-        <h3>Future Projects</h3>
-        <p>
-          I plan to add selected coursework, data analysis, and machine learning
-          projects here as they become polished and publicly shareable.
+
+        <div class="item-heading">
+          <h3>Quantitative ETF Factor Research</h3>
+          <span class="date">Nov 2026 – Present</span>
+        </div>
+
+        <p class="meta">
+          Quantitative Finance &amp; Statistical Modeling | In Progress
         </p>
+
+        <p>
+          Investigating quantitative trading signals and
+          financial risk modeling using historical market data
+          from five exchange-traded funds:
+          SPY, QQQ, IWM, TLT, and GLD.
+        </p>
+
+        <p>
+          Collected daily historical market data from 2015
+          to 2025, including open, high, low, close, adjusted
+          close, and trading volume.
+        </p>
+
+        <p>
+          The project explores factor construction, statistical
+          relationships between financial variables, trading
+          signal generation, and risk-adjusted strategy evaluation.
+        </p>
+
+        <div>
+          <span class="tag">R</span>
+          <span class="tag">Quantitative Finance</span>
+          <span class="tag">Financial Time Series</span>
+          <span class="tag">Factor Modeling</span>
+          <span class="tag">Risk Analysis</span>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h2>Skills</h2>
+    <!-- Technical Skills -->
+
+    <section id="skills" class="skills">
+      <h2>Technical Skills</h2>
 
       <p>
-        <span class="tag">Python</span>
-        <span class="tag">R</span>
-        <span class="tag">Statistics</span>
-        <span class="tag">Machine Learning</span>
-        <span class="tag">Data Analysis</span>
-        <span class="tag">LaTeX</span>
-        <span class="tag">Git</span>
+        <strong>Programming:</strong>
+        Python, R, SQL, SAS (Certified), C
+      </p>
+
+      <p>
+        <strong>Statistical Methods:</strong>
+        Regression Analysis, Statistical Inference,
+        ANOVA/ANCOVA, Non-parametric Tests,
+        Risk Modeling, Model Selection
+      </p>
+
+      <p>
+        <strong>Machine Learning:</strong>
+        Logistic Regression, Random Forest, XGBoost,
+        Neural Networks, Feature Engineering,
+        Cross-Validation, Temporal Validation,
+        Ablation Analysis
+      </p>
+
+      <p>
+        <strong>Libraries &amp; Frameworks:</strong>
+        NumPy, Pandas, Scikit-learn, PyTorch, Django
+      </p>
+
+      <p>
+        <strong>Research &amp; Computing Tools:</strong>
+        Git/GitHub, Linux, SSH, Slurm, HPC,
+        vLLM, LaTeX, Quarto
       </p>
     </section>
 
-    <section>
+    <!-- Contact -->
+
+    <section id="contact">
       <h2>Contact</h2>
 
       <p>
-        I am open to research collaborations, applied statistics projects,
-        and opportunities related to statistical machine learning and data science.
+        I am currently seeking Summer 2027 internship
+        opportunities in quantitative research,
+        data science, machine learning, and financial
+        risk modeling.
       </p>
 
       <p>
-        Email: <a href="rx23@fsu.edu">rx23@fsu.edu</a>
+        I am also open to research collaborations and
+        applied statistical modeling projects.
+      </p>
+
+      <p>
+        <strong>Work Authorization:</strong>
+        U.S. Permanent Resident
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:runyangg@umich.edu">
+          runyangg@umich.edu
+        </a>
+      </p>
+
+      <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/runyangxu"
+           target="_blank"
+           rel="noopener noreferrer">
+          github.com/runyangxu
+        </a>
       </p>
     </section>
 
+    <!-- Footer -->
+
     <footer>
-      <p>© 2026 Runyang Xu. Last updated: April 2026.</p>
+      <p>
+        &copy; 2026 Runyang Xu. Last updated: December 2026.
+      </p>
     </footer>
 
   </div>
